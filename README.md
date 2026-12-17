@@ -41,7 +41,12 @@ Le choix de la broche `CS` (passée à `SD.begin(SD_CS_PIN)`) dépend du câblag
 | **Arduino Uno / Nano / Leonardo** + module SD externe    | `4` ou `10` (`SS`)               | Vérifiez le marquage `CS` sur votre module ; sur AVR, gardez la broche `SS` matérielle (`10`) en `OUTPUT` en mode maître SPI. |
 | **Arduino Mega 2560** + module SD externe                | `4` ou `53` (`SS`)               | Sur Mega, la broche `SS` matérielle est `53` (SPI matériel sur `50` MISO, `51` MOSI, `52` SCK).                              |
 | **Arduino Due** + module/shield SD                       | `4` (ou broche dédiée du shield) | Logique **3,3 V** : n'appliquez pas de `5 V` directement sur les broches de la carte Due.                                      |
+## Auteur et ressources
 
+* **Auteur** : Cordier Yves (2020–2026)
+* **Site web** : [https://altituduino.com](https://altituduino.com)
+* **Dépôt Git** : `https://github.com/yvescordier/DataFile.git`
+* **Licence** : GNU General Public License (GPL v3)
 ## Licence
 
 Distribué sous licence **GNU General Public License (GPLv3)** (conception initiale par Cordier Yves, 24/04/2016 ; version 2.2, 11/12/2026).
