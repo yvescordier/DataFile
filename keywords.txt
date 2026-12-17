@@ -1,0 +1,27 @@
+# Syntax coloring map for DataFile
+
+# Classes & types (KEYWORD1)
+DataFile	KEYWORD1
+
+# Public methods & operators (KEYWORD2)
+open	KEYWORD2
+close	KEYWORD2
+isOpen	KEYWORD2
+rawFile	KEYWORD2
+available	KEYWORD2
+seek	KEYWORD2
+rewind	KEYWORD2
+peekComment	KEYWORD2
+setComment	KEYWORD2
+readComment	KEYWORD2
+skipeoln	KEYWORD2
+skipUntil	KEYWORD2
+skipAfter	KEYWORD2
+eof	KEYWORD2
+skipNonNumeric	KEYWORD2
+readpos	KEYWORD2
+readlong	KEYWORD2
+readfloat	KEYWORD2
+readfloatln	KEYWORD2
+readlongln	KEYWORD2
+readposln	KEYWORD2
